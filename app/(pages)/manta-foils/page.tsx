@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import MantaFoils2Content from "@/components/manta-foils-2/MantaFoils2Content";
+import TakeOffEvoContent from "@/components/takeoff-evo/TakeOffEvoContent";
 
 export const metadata: Metadata = {
   title: "Manta TakeOff Evo Foil Assist | Winging WA | Western Australia Dealer",
@@ -14,7 +14,7 @@ export default function MantaFoilsPage() {
     <div className="min-h-screen flex flex-col bg-[#4A505B] text-white overflow-x-clip">
       <Navbar />
       <main className="flex-1 pt-24 sm:pt-28">
-        <MantaFoils2Content />
+        <TakeOffEvoContent />
       </main>
       <Footer />
     </div>
