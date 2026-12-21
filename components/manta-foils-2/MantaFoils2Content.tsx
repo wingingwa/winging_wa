@@ -6,9 +6,9 @@ import { PhoneCall, Mail } from "lucide-react";
 import "./manta-foils-2.css";
 import { mantaFoilsFirstTwoSectionsHtml } from "./mantaFoilsFirstTwoSectionsHtml";
 
-const brochurePages = Array.from({ length: 21 }, (_, i) => ({
+const brochurePages = Array.from({ length: 19 }, (_, i) => ({
   num: i + 1,
-  src: `/manta-brochure/page-${String(i + 2).padStart(2, "0")}.png`,
+  src: `/manta-brochure/page-${String(i + 3).padStart(2, "0")}.png`,
 }));
 
 const MantaFoils2Content = () => {
